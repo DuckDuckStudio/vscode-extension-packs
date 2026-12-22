@@ -27,7 +27,7 @@ jobs:
 
       - name: 安装 just
         shell: bash
-        run: snap install --edge --classic just
+        run: sudo snap install --edge --classic just
 
       - name: 打包扩展包
         shell: bash

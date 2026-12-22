@@ -18,10 +18,11 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: 设置 Vite+
-        uses: voidzero-dev/setup-vp@18364cd6654b7cbd8e66ce9e864c858e19681f28 # v1.23.1
+      - name: 设置 pnpm 和 Node.js
+        uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
         with:
-          node-version: "latest"
+          runtime: "node@latest"
+          install: false
 
       - name: 安装 just
         shell: bash

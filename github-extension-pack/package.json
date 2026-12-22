@@ -1,0 +1,41 @@
+{
+    "name": "github-extension-pack",
+    "displayName": "GitHub 扩展包",
+    "description": "GitHub 相关的 VSCode 扩展。",
+    "version": "1.0.0",
+    "author": {
+        "name": "鸭鸭「カモ」",
+        "url": "https://duckduckstudio.github.io/yazicbs.github.io/zh_cn/index.html"
+    },
+    "publisher": "duckstudio",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/DuckDuckStudio/vscode-extension-packs.git",
+        "directory": "github-extension-pack/"
+    },
+    "bugs": {
+        "url": "https://github.com/DuckDuckStudio/vscode-extension-packs/issues"
+    },
+    "keywords": [
+        "GitHub"
+    ],
+    "scripts": {
+        "vscode:prepublish": "node -e \"require('fs').copyFileSync('../LICENSE', 'LICENSE')\""
+    },
+    "engines": {
+        "vscode": "^1.150.0"
+    },
+    "categories": [
+        "Extension Packs"
+    ],
+    "extensionPack": [
+        "GitHub.remotehub",
+        "github.vscode-github-actions",
+        "GitHub.vscode-pull-request-github",
+        "zizmor.zizmor-vscode"
+    ],
+    "devDependencies": {
+        "@vscode/vsce": "^4.1.1"
+    }
+}

@@ -1,6 +1,6 @@
 # GitHub Extension Pack
 
-Python 相关的 VSCode 扩展。
+GitHub 相关的 VSCode 扩展。
 
 ## 组成
 

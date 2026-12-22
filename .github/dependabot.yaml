@@ -5,6 +5,10 @@ updates:
     schedule:
       interval: "daily"
   - package-ecosystem: "npm"
-    directory: "/"
+    directory: "/python-extension-pack/"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "npm"
+    directory: "/github-extension-pack/"
     schedule:
       interval: "daily"
